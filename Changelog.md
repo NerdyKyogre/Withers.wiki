@@ -33,7 +33,7 @@
 
 <br>
 
-### **_<p align=center> What's Next:_**<br> 
+### **_<p align=center> What's Next_**<br> 
 
   - Integrate support for additional PC building site lists (suggestions on sites to add are appreciated!)
   - Add client side latency/performance/load metrics
