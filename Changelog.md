@@ -7,9 +7,9 @@
 
 **v2.2.0**
   - Added support for the Geizhals network, Tweakers, Buildapc.gg, and Meupc.
-  - Changed webdriver settings to improve usability -- you shouldn't see errors about an incorrect chromedriver version anymore.
+  - Changed webdriver settings to improve usability -- this prevents errors about an incorrect chromedriver version.
   - Webdriver user agents now update automatically when the bot is started.
-  - Updated requirements.txt to include requests. If you are updating your instance from a previous release, make sure to install requirements again before running the bot. 
+  - Updated requirements.txt to include requests.
   <br>
 
 **v2.1.0**
