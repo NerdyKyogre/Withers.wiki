@@ -5,6 +5,13 @@
 ### **_<p align=center> What's New_**
 <br>
 
+**v2.2.0**
+  - Added support for the Geizhals network, Tweakers, Buildapc.gg, and Meupc.
+  - Changed webdriver settings to improve usability -- you shouldn't see errors about an incorrect chromedriver version anymore.
+  - Webdriver user agents now update automatically when the bot is started.
+  - Updated requirements.txt to include requests. If you are updating your instance from a previous release, make sure to install requirements again before running the bot. 
+  <br>
+
 **v2.1.0**
   - ~~Added support for PCPriceTracker.in build links.~~ Well, this didn't last long; cloudflare updated and our production instance is getting captcha'd *hard*. If you want to try this module yourself, run the bot with the command line argument ``--use-extended-modules``. We're currently looking into a workaround to make PCPT support more reliable.
   - Links to individual parts in PCPP lists now match the country of the full list.
