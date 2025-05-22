@@ -5,6 +5,11 @@
 ### **_<p align=center> What's New_**
 <br>
 
+**v2.2.2**
+  - Fixed a menagerie of bugs with buildapc.gg links; they should now all parse correctly, even the Swedish ones!
+  - Added support for Hinta.fi.
+  <br>
+
 **v2.2.0**
   - Added support for the Geizhals network, Tweakers, Buildapc.gg, and Meupc.
   - Changed webdriver settings to improve usability -- this prevents errors about an incorrect chromedriver version.
