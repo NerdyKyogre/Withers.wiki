@@ -5,6 +5,12 @@
 ### **_<p align=center> What's New_**
 <br>
 
+**v2.2.3**
+  - Fixed a bug that caused the bot to happily ignore you (or pull a random list from the backrooms) if you pasted the wrong PCPP link.
+  - Added proper support for multiple items in the same category for Geizhals, fixing a bug that caused items to be assigned the wrong quantity.
+  - Zero-quantity Geizhals items are now supported.
+  <br>
+
 **v2.2.2**
   - Fixed a menagerie of bugs with buildapc.gg links; they should now all parse correctly, even the Swedish ones!
   - Added support for Hinta.fi.
